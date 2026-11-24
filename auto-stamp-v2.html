@@ -120,7 +120,7 @@
   </div>
   <aside id="panel">
     <h1>自动盖章台</h1>
-    <p class="intro">打印机出纸后，机械臂把纸放到盖章机台面上。盖章机按 PDF 里的坐标盖签名章和公章，也能盖一半一半的骑缝章。盖好的纸分进正本盘和副本盘，正本每页由高拍仪拍一张，自动拼成 PDF。</p>
+    <p class="intro">打印机出纸后，机械臂（uArm Swift Pro）把纸放到盖章机台面上。盖章机是一台二手 3D 打印机（响尾蛇 X2），喷头旁边夹着章座。它按 PDF 里的坐标盖签名章和公章，也能盖一半一半的骑缝章。盖好的纸分进正本盘和副本盘，正本每页由高拍仪拍一张，自动拼成 PDF。</p>
     <p class="sub">拖动旋转，滚轮或双指缩放，右键拖动平移。机器、A4 纸和章都按实物尺寸。整套占地约 1.2 m × 1.1 m。</p>
     <div class="ctrls">
       <button class="chip" id="play">暂停</button>
@@ -143,20 +143,24 @@
 
     <h2>要买什么</h2>
     <table>
-      <tr><td>二手 3D 打印机（CR-10S，台面 30×30 cm），拆掉喷头当盖章机，不加热<span class="st wait">在谈</span></td><td class="p">¥480</td></tr>
-      <tr><td>金属 SCARA 机械臂（臂长 30 cm）+ 气动吸盘、气泵<span class="st wait">等卖家回复</span></td><td class="p">¥500</td></tr>
-      <tr><td>高拍仪（A4，USB 免驱）<span class="st buy">待买</span></td><td class="p">¥150–250</td></tr>
-      <tr><td>小 USB 摄像头（装在横梁上，盖之前核对位置）<span class="st buy">可晚点买</span></td><td class="p">¥40</td></tr>
-      <tr><td>舵机 + USB 舵机控制板（放下、抬起签名章）<span class="st buy">待买</span></td><td class="p">¥50</td></tr>
-      <tr><td>弹簧、光轴、直线轴承、螺丝<span class="st buy">待买</span></td><td class="p">¥40</td></tr>
-      <tr><td>盖章垫 + 速干印泥 + 印泥盒（先拿来测力度）<span class="st buy">先买</span></td><td class="p">¥50</td></tr>
-      <tr><td>两个章座、定位角、吸盘架、摄像头支架，约 300 g<span class="st print">找人代打</span></td><td class="p">¥50</td></tr>
+      <tr><td>二手 3D 打印机 Artillery 响尾蛇 X2（台面 30×30 cm），喷头留着、不加热<span class="st ok">已买</span></td><td class="p">¥300</td></tr>
+      <tr><td>二手 uArm Swift Pro 机械臂（底座自带气泵）<span class="st ok">已买</span></td><td class="p">¥300</td></tr>
+      <tr><td>MG90S 舵机（补转腕）<span class="st buy">待买</span></td><td class="p">¥11</td></tr>
+      <tr><td>缓冲吸盘杆 + 风琴硅胶吸盘 + 4 mm 气管<span class="st buy">待买</span></td><td class="p">¥15</td></tr>
+      <tr><td>快干印泥（圆形铁盒，买两盒一样的）<span class="st buy">待买</span></td><td class="p">¥30</td></tr>
+      <tr><td>高拍仪（A4，USB 免驱）<span class="st buy">待买</span></td><td class="p">¥130</td></tr>
+      <tr><td>弹簧、螺丝<span class="st buy">待买</span></td><td class="p">¥25</td></tr>
+      <tr><td>PLA 耗材（卖家送的话不用买）<span class="st buy">看情况</span></td><td class="p">¥0–50</td></tr>
+      <tr><td>章座、定位角、骑缝台阶片、印泥盒托、转腕支架<span class="st print">X2 自己打</span></td><td class="p">—</td></tr>
+      <tr><td>机械臂电源 12 V 5 A、USB 线（卖家没给的话）<span class="st wait">到货再看</span></td><td class="p">¥30</td></tr>
       <tr><td>正本盘、副本盘（A4 文件盘 ×2）<span class="st buy">待买</span></td><td class="p">¥30</td></tr>
       <tr><td>带电源的 USB 集线器<span class="st buy">待买</span></td><td class="p">¥40</td></tr>
-      <tr><td>负责人的签名章（还没有的话去刻章店做）<span class="st buy">看情况</span></td><td class="p">¥30–80</td></tr>
-      <tr class="sum"><td>合计</td><td class="p">约 ¥1,500</td></tr>
+      <tr><td>小 USB 摄像头（盖之前核对位置）<span class="st buy">可晚点买</span></td><td class="p">¥40</td></tr>
+      <tr><td>签名章 + 抬章的舵机（先手签，后期再加）<span class="st buy">可晚点买</span></td><td class="p">¥50–100</td></tr>
+      <tr><td>盖章垫<span class="st ok">家里有</span></td><td class="p">—</td></tr>
+      <tr class="sum"><td>合计（已花 ¥600）</td><td class="p">约 ¥1,050</td></tr>
     </table>
-    <p class="later">还是人来做：写「签字」的几处手签（签完放到高拍仪下补拍一张）、装订、厚标书侧边的骑缝章、封标。</p>
+    <p class="later">还是人来做：盖完章最后手签（电脑列出要签的页码和处数，签完把正本签字页放到高拍仪下补拍）、装订、厚标书侧边的骑缝章、封标。</p>
   </aside>
 </div>
 
@@ -4070,6 +4074,15 @@ const M = {
   cable: std(0x1f2226, { roughness: 0.7 }),
   led: std(0xf4f4f4, { emissive: 0xffffff, emissiveIntensity: 0 }),
   lcd: new THREE.MeshBasicMaterial({ color: 0x3b6fd8 }),
+  x2body: std(0x24272c, { roughness: 0.5 }),
+  x2frame: std(0x2c2f35, { metalness: 0.45, roughness: 0.42 }),
+  x2slot: std(0x16181b, { roughness: 0.6 }),
+  headBlue: std(0x2f6fd6, { roughness: 0.42, metalness: 0.2 }),
+  headPurple: std(0x6c5fd0, { roughness: 0.5 }),
+  bronze: std(0x8b6a3e, { metalness: 0.35, roughness: 0.55 }),
+  ua: std(0x1d1f23, { roughness: 0.45, metalness: 0.2 }),
+  uaArm: std(0x24272c, { metalness: 0.5, roughness: 0.35 }),
+  orange: std(0xe0531f, { roughness: 0.5 }),
 };
 const ink = (c) => std(c, { roughness: 0.25, transparent: true, opacity: 0.85 });
 
@@ -4090,9 +4103,9 @@ function cyl(r, h, mat, x, y, z, parent, r2, seg = 36) {
 }
 const grp = (x, y, z, parent) => { const g = new THREE.Group(); g.position.set(x, y, z); (parent || scene).add(g); return g; };
 // aluminium extrusion (2020 / 2040 / 4040) as a box with slot lines along its long axis
-function ext(cx, cy, cz, sx, sy, sz, parent) {
+function ext(cx, cy, cz, sx, sy, sz, parent, mat = M.alu, slotMat = M.slot) {
   const g = grp(cx, cy, cz, parent);
-  add(new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), M.alu), g);
+  add(new THREE.Mesh(new THREE.BoxGeometry(sx, sy, sz), mat), g);
   const s = [sx, sy, sz], L = Math.max(...s), ax = s.indexOf(L);
   for (let f = 0; f < 3; f++) {
     if (f === ax) continue;
@@ -4100,21 +4113,10 @@ function ext(cx, cy, cz, sx, sy, sz, parent) {
     for (const sign of [-1, 1]) for (const off of offs) {
       const size = [0, 0, 0]; size[ax] = L * 0.999; size[f] = 0.02; size[o] = 0.6;
       const p = [0, 0, 0]; p[f] = sign * (s[f] / 2 + 0.001); p[o] = off;
-      const m = new THREE.Mesh(new THREE.BoxGeometry(...size), M.slot); m.position.set(...p); g.add(m);
+      const m = new THREE.Mesh(new THREE.BoxGeometry(...size), slotMat); m.position.set(...p); g.add(m);
     }
   }
   return g;
-}
-// rounded "stadium" link from x=0 to x=L, radius r, thickness t (y 0..t)
-function stadium(L, r, t, mat, parent) {
-  const s = new THREE.Shape();
-  s.moveTo(0, -r); s.lineTo(L, -r);
-  s.absarc(L, 0, r, -Math.PI / 2, Math.PI / 2, false);
-  s.lineTo(0, r);
-  s.absarc(0, 0, r, Math.PI / 2, Math.PI * 1.5, false);
-  const g = new THREE.ExtrudeGeometry(s, { depth: t, bevelEnabled: true, bevelThickness: 0.2, bevelSize: 0.2, bevelSegments: 2, curveSegments: 24 });
-  g.rotateX(-Math.PI / 2);
-  return add(new THREE.Mesh(g, mat), parent);
 }
 function cable(points, mat = M.cable, r = 0.22) {
   return add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(points), 60, r, 6, false), mat));
@@ -4132,19 +4134,23 @@ const seg = (t, a, b) => ease(THREE.MathUtils.clamp((t - a) / (b - a), 0, 1));
 
 // ---------- key dimensions (cm) ----------
 const A4W = 21, A4H = 29.7;
-const GX = 40, CZ = -14;          // stamping machine: gantry plane x, machine centre z
-const HX = 35;                    // x of the seal heads (in front of the gantry beam)
-const BED_TOP = 6.8, PAD_TOP = 7.1, PAPER_Y = 7.12, INK_Y = 7.86;
-const SEAL_DROP = 15, SIG_DROP = 16.5, SIG_LIFT = 4;
+const HX = 39.5;                  // x of the nozzle and the seal heads; the machine's front faces the arm (-x)
+const GX = HX + 4, CZ = -14;      // x of the X beam, machine centre z
+const MX = HX + 1;                // centre of the printer base
+const NX = HX - GX;               // nozzle x on the carriage (gantry-local)
+const BED_TOP = 13.6, PAD_TOP = 13.9, PAPER_Y = 13.92, INK_Y = 14.66;
+const SEAL_DROP = 10, SIG_DROP = 11.5, SIG_LIFT = 4;   // seal faces below the X beam
 const TRAVEL = PAPER_Y + SEAL_DROP + 4;
 const SEAL_DAB = INK_Y + SEAL_DROP - 0.5, SEAL_PRESS = PAPER_Y + SEAL_DROP - 0.8;
 const SIG_DAB = INK_Y + SIG_DROP - 0.4, SIG_PRESS = PAPER_Y + SIG_DROP - 0.6;
 const QF_PRESS = PAPER_Y + 0.03 + SEAL_DROP - 0.8;
-const OFF = { seal: 0, sig: 7, cam: -6 };       // head z offsets on the carriage
+const OFF = { seal: 6.5, sig: -6.5, cam: 0 };     // head z offsets from the nozzle
+const CAM_DX = -3.4;                              // the check camera sits just in front of the nozzle
 const INK_B = [11.5, 0];                          // ink box, bed-local
 const PAGE_CX = -4.5, QB_CX = PAGE_CX + 2.1;      // sheet centres on the bed (bed-local x)
-const LOAD_BX = 23;                               // bed pulled all the way toward the arm
+const LOAD_BX = HX - 13;                          // bed run all the way out toward the arm
 const bxFor = (px) => HX - px;
+const bxCam = (px) => HX + CAM_DX - px;
 const zcFor = (pz, off) => CZ + pz - off;
 // stamp spots on the bid page (canvas px, 20 px = 1 cm)
 const SEAL_PX = [122, 476], SIG_PX = [250, 416];
@@ -4156,146 +4162,198 @@ const QF_B = [PAGE_CX + A4W / 2, 0];              // right edge of page 1, mid-h
 // ---------- table ----------
 box(320, 2, 220, M.table, 15, -1, -15);
 
-// ---------- stamping machine: used CR-10S, hot end removed, front faces the arm (-x) ----------
-const RX0 = 19, RX1 = 65;
-ext((RX0 + RX1) / 2, 2, CZ - 24, RX1 - RX0, 4, 2);
-ext((RX0 + RX1) / 2, 2, CZ + 24, RX1 - RX0, 4, 2);
-ext((RX0 + RX1) / 2, 2, CZ, RX1 - RX0, 4, 4);
-ext(RX0 + 1, 1.8, CZ, 2, 3.6, 46);
-ext(RX1 - 1, 1.8, CZ, 2, 3.6, 46);
-box(4.2, 4.2, 4.2, M.black, RX1 + 2.2, 2.1, CZ);
-for (const dz of [-24, 24]) {
-  ext(GX, 33, CZ + dz, 4, 58, 2);
-  box(4.2, 4.2, 4.2, M.black, GX + 4.6, 6.1, CZ + dz);
-  cyl(0.9, 1.4, M.alu, GX + 4.6, 8.9, CZ + dz);
-  cyl(0.4, 52.4, M.steel, GX + 4.6, 35.4, CZ + dz, undefined, undefined, 12);
-  box(4.6, 0.8, 3, M.black, GX + 2.8, 62.4, CZ + dz);
+// ---------- stamping machine: used Artillery Sidewinder X2 (55 × 40.5 × 64 cm). Hot end kept, never heated ----------
+box(40.5, 7, 55, M.x2body, MX, 3.5, CZ);                        // base with the board and power supply
+box(0.3, 5.4, 9.4, M.black, MX - 20.3, 3.8, CZ - 16);
+const x2lcd = new THREE.Mesh(new THREE.PlaneGeometry(8.2, 4.6), M.lcd);
+x2lcd.rotation.y = -Math.PI / 2; x2lcd.position.set(MX - 20.47, 3.8, CZ - 16); scene.add(x2lcd);
+ext(MX, 8.25, CZ, 42, 2.5, 8, undefined, M.x2frame, M.x2slot);  // Y rail: the bed runs along it
+box(4.2, 4.2, 4.2, M.black, MX + 22.6, 9.6, CZ);                // Y motor
+const UPZ = 25.5, ZSX = GX + 3;
+for (const s of [-1, 1]) {
+  ext(ZSX, 35, CZ + s * UPZ, 4, 56, 2, undefined, M.x2frame, M.x2slot);
+  box(4.2, 4.2, 4.2, M.black, ZSX, 9.1, CZ + s * 22);
+  cyl(0.9, 1.4, M.alu, ZSX, 11.9, CZ + s * 22);
+  cyl(0.4, 52.5, M.steel, ZSX, 38.85, CZ + s * 22, undefined, undefined, 12);
+  cyl(1.0, 0.8, M.alu, ZSX, 65.5, CZ + s * 22);
 }
-ext(GX, 63, CZ, 4, 2, 50);
-// gantry (moves up/down on the two lead screws)
+ext(ZSX, 64, CZ, 4, 2, 55, undefined, M.x2frame, M.x2slot);
+for (const dx of [-1.05, 1.05]) box(0.12, 0.6, 44, M.black, ZSX + dx, 65.5, CZ);   // belt keeping both Z screws in step
+// gantry (both lead screws lift it)
 const gantry = grp(GX, TRAVEL, CZ);
-ext(0, 0, 0, 2, 4, 44, gantry);
-for (const sz of [-1, 1]) {
-  box(6.5, 8, 0.8, M.black, 1.5, 0, sz * 22.4, gantry);
-  box(3.4, 0.8, 3, M.black, 3.6, -2.6, sz * 24, gantry);
-  box(2.2, 1.6, 2.2, M.brass, 4.6, -3.6, sz * 24, gantry);
+ext(0, 0, 0, 2, 4, 49, gantry, M.x2frame, M.x2slot);
+for (const s of [-1, 1]) {
+  box(7, 8, 0.6, M.black, 2.5, 0, s * 24.2, gantry);
+  box(3.4, 0.8, 3, M.black, 3, -2.6, s * 22, gantry);
+  box(2.2, 1.6, 2.2, M.brass, 3, -3.6, s * 22, gantry);
 }
-box(4.2, 4.2, 4.2, M.black, 3.4, 0, 19.2, gantry);
+box(4.2, 4.2, 4.2, M.black, 3.2, 0, -19.5, gantry);
 box(0.15, 0.6, 40, M.black, -1.08, 1.3, 0, gantry);
-// X carriage with the two seal heads and the check camera
+// print head carriage, with the two seal heads and the check camera beside the nozzle
 const xcar = grp(0, 0, 0, gantry);
-box(1, 8, 9.5, M.black, -1.6, 0, 0, xcar);
-for (const [y, z] of [[3, -3.5], [3, 3.5], [-3, 0]]) { const w = cyl(0.8, 0.7, M.white, -0.8, y, z, xcar, undefined, 20); w.rotation.z = Math.PI / 2; }
-box(5, 0.8, 12, M.white, -4.4, -2.2, -2.5, xcar);
+box(0.6, 6.5, 7.4, M.black, -1.3, 0, 0, xcar);
+for (const [y, z] of [[2.6, -2.5], [2.6, 2.5], [-2.6, 0]]) { const w = cyl(0.6, 1.2, M.dark, -0.4, y, z, xcar, undefined, 20); w.rotation.z = Math.PI / 2; }
+box(4.4, 5.4, 6.6, M.headBlue, NX, 1.4, 0, xcar);
+box(4.0, 4.0, 6.0, M.headPurple, NX - 0.2, -3.2, 0, xcar);
+cyl(1.4, 0.2, M.dark, NX - 2.3, 1.6, 0, xcar, undefined, 24).rotation.z = Math.PI / 2;
+box(1.6, 0.9, 1.6, M.alu, NX, -5.65, 0, xcar);
+cyl(0.32, 0.9, M.brass, NX, -6.55, 0, xcar, 0.08, 16);
+box(3.4, 0.8, 14.1, M.white, NX, 4.5, 3.45, xcar);              // printed bar on top of the head
+box(1.4, 1.8, 1.4, M.white, NX + 1.6, 3.3, OFF.seal, xcar);
+box(1.4, 2.1, 1.2, M.white, NX + 1.4, 5.95, -3.0, xcar);
 // 公章 head: spring floating holder
-const sealHead = grp(HX - GX, 0, OFF.seal, xcar);
-box(5.6, 0.8, 5.6, M.white, 0, -3.0, 0, sealHead);
-for (const sx of [-1, 1]) box(0.7, 6.2, 1.4, M.white, sx * 2.6, -6.5, 0, sealHead);
-cyl(2.6, 2.4, M.white, 0, -10.4, 0, sealHead);
+const sealHead = grp(NX, 0, OFF.seal, xcar);
+box(5.6, 0.8, 5.6, M.white, 0, 2.0, 0, sealHead);
+for (const sx of [-1, 1]) box(0.7, 6.2, 1.4, M.white, sx * 2.6, -1.5, 0, sealHead);
+cyl(2.6, 2.4, M.white, 0, -5.4, 0, sealHead);
 const sealA = grp(0, -SEAL_DROP, 0, sealHead);
 cyl(2.1, 0.4, M.sealA, 0, 0.2, 0, sealA);
 cyl(1.85, 5, M.handle, 0, 2.9, 0, sealA, 2.05);
 cyl(1.5, 1.2, M.handle, 0, 6.0, 0, sealA);
 const springA = add(new THREE.Mesh(new THREE.TubeGeometry(new Helix(1.3, 6), 240, 0.14, 6, false), M.steel), sealHead);
 // 签名章 head: same holder on a slide, a servo lifts it out of the way
-const sigHead = grp(HX - GX, 0, OFF.sig, xcar);
-box(3.6, 1, 4, M.white, 1.4, 2.5, -1.6, sigHead);
-box(4.2, 2.2, 1.3, M.blue, 0.6, 4.1, -1.9, sigHead);
-const horn = grp(-1.1, 4.1, -1.1, sigHead);
+const sigHead = grp(NX, 0, OFF.sig, xcar);
+box(3.6, 1, 6.5, M.white, 1.4, 7.5, 0.5, sigHead);
+box(4.2, 2.2, 1.3, M.blue, 0.6, 9.1, -1.9, sigHead);
+const horn = grp(-1.1, 9.1, -1.1, sigHead);
 box(3.4, 0.45, 0.3, M.white, -1.5, 0, 0, horn);
-for (const sx of [-1, 1]) cyl(0.25, 13, M.steel, sx * 2.2, -4, -1.9, sigHead, undefined, 10);
+for (const sx of [-1, 1]) cyl(0.25, 13, M.steel, sx * 2.2, 1, -1.9, sigHead, undefined, 10);
 const sigSlide = grp(0, 0, 0, sigHead);
-box(5.4, 0.8, 3.4, M.white, 0, -4.0, 0, sigSlide);
-for (const sx of [-1, 1]) box(0.6, 6.0, 1.0, M.white, sx * 2.5, -7.3, 0, sigSlide);
-box(5.4, 2.2, 3.2, M.white, 0, -11.0, 0, sigSlide);
+box(5.4, 0.8, 3.4, M.white, 0, 1.0, 0, sigSlide);
+for (const sx of [-1, 1]) box(0.6, 6.0, 1.0, M.white, sx * 2.5, -2.3, 0, sigSlide);
+box(5.4, 2.2, 3.2, M.white, 0, -6.0, 0, sigSlide);
 const sealB = grp(0, -SIG_DROP, 0, sigSlide);
 box(4.6, 0.4, 1.8, M.sealB, 0, 0.2, 0, sealB);
 box(4.0, 5.0, 1.5, M.black, 0, 2.9, 0, sealB);
 box(2.6, 1.2, 1.0, M.black, 0, 6.0, 0, sealB);
 const springB = add(new THREE.Mesh(new THREE.TubeGeometry(new Helix(0.9, 6), 240, 0.12, 6, false), M.steel), sigSlide);
-// check camera
-const camHead = grp(HX - GX, -7, OFF.cam, xcar);
-box(1.2, 3.5, 1.2, M.white, 0, 2.65, 0, camHead);
+// check camera, in front of the nozzle
+const camHead = grp(NX + CAM_DX, -1, 0, xcar);
+box(1.4, 1.2, 1.6, M.white, 1.6, 0.4, 0, camHead);
 box(2.4, 1.8, 2.4, M.black, 0, 0, 0, camHead);
 cyl(0.6, 0.6, std(0x0b0d10, { roughness: 0.2, metalness: 0.4 }), 0, -1.2, 0, camHead);
 const camLens = new THREE.Object3D(); camLens.position.set(0, -1.5, 0); camHead.add(camLens);
 
-// bed (moves along x on the centre rail)
+// bed (runs along x on the Y rail); leveling knobs screwed all the way in so the springs are solid
 const bed = grp(LOAD_BX, 0, CZ);
-box(29, 0.5, 29, M.dark, 0, 4.85, 0, bed);
-for (const sx of [-8, 8]) for (const sz of [-2.6, 2.6]) box(1.6, 0.6, 1.2, M.black, sx, 4.3, sz, bed);
+box(29, 0.5, 29, M.x2frame, 0, 10.1, 0, bed);
+for (const sx of [-7, 7]) for (const sz of [-4.65, 4.65]) { const w = cyl(0.9, 0.7, M.dark, sx, 8.6, sz, bed, undefined, 20); w.rotation.x = Math.PI / 2; }
 for (const sx of [-13, 13]) for (const sz of [-13, 13]) {
-  cyl(0.55, 1.2, M.steel, sx, 5.7, sz, bed, undefined, 12);
-  cyl(1.1, 0.6, M.black, sx, 4.3, sz, bed);
+  cyl(0.55, 2.4, M.steel, sx, 11.55, sz, bed, undefined, 12);
+  cyl(1.2, 0.7, M.black, sx, 9.45, sz, bed);
 }
-box(31, 0.4, 31, M.bed, 0, 6.6, 0, bed);
-box(22.6, 0.3, 30.4, M.rubber, -3.8, 6.95, 0, bed);
-box(0.5, 0.8, 7, M.white, -15.25, 7.5, 11.85, bed);
-box(7, 0.8, 0.5, M.white, -12, 7.5, 15.1, bed);
+box(31, 0.6, 31, M.bed, 0, 13.05, 0, bed);
+box(31, 0.25, 31, M.bronze, 0, 13.475, 0, bed);
+box(22.6, 0.3, 30.4, M.rubber, -3.8, BED_TOP + 0.15, 0, bed);
+box(0.5, 0.8, 7, M.white, -15.25, BED_TOP + 0.7, 11.85, bed);
+box(7, 0.8, 0.5, M.white, -12, BED_TOP + 0.7, 15.1, bed);
 const inkBox = grp(INK_B[0], BED_TOP, INK_B[1], bed);
+cyl(3.95, 0.5, M.white, 0, 0.25, 0, inkBox);
 cyl(3.4, 1.0, M.black, 0, 0.5, 0, inkBox);
 cyl(3.05, 0.06, M.inkRed, 0, 1.03, 0, inkBox);
-const inkTag = new THREE.Object3D(); inkTag.position.set(INK_B[0], 8.2, INK_B[1]); bed.add(inkTag);
-const stopTag = new THREE.Object3D(); stopTag.position.set(-15.2, 8, 14.5); bed.add(stopTag);
-// control box of the printer, kept as the stamping machine's controller
-box(16, 9, 21, M.black, 77, 4.5, -8);
-const lcd = new THREE.Mesh(new THREE.PlaneGeometry(7, 3.6), M.lcd); lcd.position.set(75.5, 6, 2.53); scene.add(lcd);
-cyl(0.9, 0.8, M.dark, 81.5, 5.8, 2.9).rotation.x = Math.PI / 2;
-cable([V(69, 1.2, -12), V(66.5, 0.4, -14), V(RX1 + 2.2, 0.6, CZ)]);
-cable([V(69, 2, -15), V(62, 1.5, -24), V(GX + 4.6, 4, CZ - 24)]);
+const inkTag = new THREE.Object3D(); inkTag.position.set(INK_B[0], BED_TOP + 1.4, INK_B[1]); bed.add(inkTag);
+const stopTag = new THREE.Object3D(); stopTag.position.set(-15.2, BED_TOP + 1.2, 14.5); bed.add(stopTag);
 
-// ---------- SCARA arm (metal, 30 cm reach) ----------
-const SX = -4, SZ = -3;
-const L1 = 16, L2 = 14;
-const scara = grp(SX, 0, SZ);
-box(14, 6, 14, M.dark, 0, 3, 0, scara);
-cyl(6, 1, M.alu, 0, 6.5, 0, scara);
-for (const [x, z] of [[-6, -6], [6, -6], [-6, 6], [6, 6]]) cyl(0.35, 0.3, M.screw, x, 6.15, z, scara);
-const j1 = grp(0, 7, 0, scara);
-cyl(5, 1.2, M.alu, 0, 0.6, 0, j1);
-for (const z of [-3, 3]) cyl(0.55, 39, M.steel, -3.2, 20.5, z, j1, undefined, 20);
-cyl(0.45, 39, std(0x7d838b, { metalness: 0.7, roughness: 0.4 }), -3.2, 20.5, 0, j1, undefined, 16);
-box(5, 1.2, 9, M.alu, -3.2, 40.6, 0, j1);
-box(4.2, 4.2, 4.2, M.black, -3.2, 43.3, 0, j1);
-const car = grp(0, 0, 0, j1);
-box(5.5, 4.5, 9, M.alu, -2.6, 0.75, 0, car);
-stadium(L1, 3.2, 1.5, M.aluArm, car);
-box(4.2, 4.2, 4.2, M.black, L1, 3.9, 0, car);
-const j2 = grp(L1, 0, 0, car);
-stadium(L2, 2.7, 1.3, M.aluArm, j2).position.y = -1.7;
-box(3.5, 3.5, 3.5, M.black, L2, 1.75, 0, j2);
-const wr = grp(L2, -1.7, 0, j2);
-cyl(0.45, 5.5, M.steel, 0, -2.75, 0, wr, undefined, 16);
-box(9, 0.8, 1.8, M.white, 0, -5.9, 0, wr);
-for (const x of [-3.5, 3.5]) {
-  cyl(0.9, 0.6, M.cup, x, -6.6, 0, wr);
-  cyl(1.2, 0.6, M.cup, x, -7.2, 0, wr);
-  cyl(0.9, 0.5, M.cup, x, -7.75, 0, wr);
-  cyl(1.0, 0.6, M.cup, x, -8.3, 0, wr, 1.45);
+// ---------- uArm Swift Pro: moves paper only. Pump in the base; DIY wrist servo where the pen holder was ----------
+const SX = -3, SZ = -3;
+const UA = { h: 10.7, off: 1.32, lo: 14.2, up: 15.9, fh: 4.45, crank: 3, tool: 11.75 };
+const LV1 = [-1.2, 1.4], LV2 = [0.4, 1.8];       // level-keeping linkage offsets
+function plate(x0, x1, r, t, mat, parent) {
+  const s = new THREE.Shape();
+  s.moveTo(x0, -r); s.lineTo(x1, -r);
+  s.absarc(x1, 0, r, -Math.PI / 2, Math.PI / 2, false);
+  s.lineTo(x0, r);
+  s.absarc(x0, 0, r, Math.PI / 2, Math.PI * 1.5, false);
+  const g = new THREE.ExtrudeGeometry(s, { depth: t, bevelEnabled: false, curveSegments: 16 });
+  g.translate(0, 0, -t / 2);
+  return add(new THREE.Mesh(g, mat), parent);
 }
-const tubeAnchor = new THREE.Object3D(); tubeAnchor.position.set(0.8, -5, 0); wr.add(tubeAnchor);
-const wristTag = new THREE.Object3D(); wristTag.position.set(0, -3, 0); wr.add(wristTag);
-// tip = bottom of the suction cups
+const ua = grp(SX, 0, SZ);
+{
+  const w = 7.5, d = 7, c = 1.8, s = new THREE.Shape();
+  s.moveTo(-w + c, -d); s.lineTo(w - c, -d); s.lineTo(w, -d + c); s.lineTo(w, d - c);
+  s.lineTo(w - c, d); s.lineTo(-w + c, d); s.lineTo(-w, d - c); s.lineTo(-w, -d + c); s.closePath();
+  const g = new THREE.ExtrudeGeometry(s, { depth: 5.8, bevelEnabled: true, bevelThickness: 0.35, bevelSize: 0.35, bevelSegments: 2 });
+  g.rotateX(-Math.PI / 2);
+  add(new THREE.Mesh(g, M.ua), ua).position.y = 0.35;
+}
+for (const s of [-1, 1]) box(9, 0.3, 2.4, M.ua, 0, 0.15, s * 8.2, ua);
+box(5.4, 1.2, 0.06, M.dark, 0, 3.4, 7.38, ua);
+const uaPort = new THREE.Object3D(); uaPort.position.set(-7.6, 5.2, 1.5); ua.add(uaPort);
+const uaYaw = grp(0, 0, 0, ua);
+cyl(5.3, 2.3, M.ua, 0, 7.65, 0, uaYaw, undefined, 40);
+box(6.2, 4.6, 7.2, M.ua, 0.2, 10.9, 0, uaYaw);
+for (const s of [-1, 1]) {
+  box(4.2, 4.2, 3.4, M.ua, 0.4, UA.h + 0.3, s * 5.3, uaYaw);
+  cyl(1.6, 0.06, M.dark, 0.4, UA.h + 0.3, s * 7.03, uaYaw, undefined, 28).rotation.x = Math.PI / 2;
+  box(1.9, 0.32, 0.06, M.orange, -0.1, UA.h + 1.1, s * 7.07, uaYaw);
+}
+const uaLo = grp(UA.off, UA.h, 0, uaYaw);
+plate(0, UA.lo, 1.6, 1.2, M.uaArm, uaLo);
+const uaCrank = grp(UA.off, UA.h, -1.9, uaYaw);
+plate(0, UA.crank, 0.7, 0.5, M.uaArm, uaCrank);
+const uaRear = grp(0, 0, -1.9, uaYaw);
+plate(0, UA.lo, 0.5, 0.5, M.uaArm, uaRear);
+const uaLev1 = grp(0, 0, 1.9, uaYaw);
+plate(0, UA.lo, 0.22, 0.3, M.uaArm, uaLev1);
+const uaElbow = grp(0, 0, 0, uaYaw);
+box(2.5, 2.6, 0.4, M.ua, -0.35, 0.85, 1.6, uaElbow);
+const uaUp = grp(0, 0, 0, uaYaw);
+plate(-UA.crank, UA.up, 1.1, 1.8, M.uaArm, uaUp);
+const uaLev2 = grp(0, 0, 1.3, uaYaw);
+plate(0, UA.up, 0.22, 0.3, M.uaArm, uaLev2);
+const uaMk1 = new THREE.Object3D(); uaMk1.position.set(UA.lo * 0.55, 1.5, 0.9); uaLo.add(uaMk1);
+const uaMk2 = new THREE.Object3D(); uaMk2.position.set(UA.up * 0.5, 1.2, 0.9); uaUp.add(uaMk2);
+// wrist: stays level; printed bracket + MG90S where the pen holder was, suction rod on the servo
+const uaW = grp(0, 0, 0, uaYaw);
+box(UA.fh + 1.2, 1.6, 2.4, M.uaArm, UA.fh / 2 + 0.2, -0.2, 0, uaW);
+box(1.0, 2.4, 0.4, M.uaArm, 0.3, 0.9, 1.3, uaW);
+box(3.6, 0.6, 2.4, M.white, UA.fh + 0.3, -1.3, 0, uaW);
+box(2.28, 2.85, 1.22, M.blue, UA.fh + 0.54, -3.04, 0, uaW);
+box(3.2, 0.25, 1.22, M.blue, UA.fh + 0.54, -2.0, 0, uaW);
+const uaRot = grp(UA.fh, -4.47, 0, uaW);
+cyl(1.0, 0.25, M.white, 0, -0.13, 0, uaRot, undefined, 24);
+cyl(0.75, 1.0, M.white, 0, -0.75, 0, uaRot, undefined, 24);
+cyl(0.75, 0.4, M.screw, 0, -1.45, 0, uaRot, undefined, 6);
+cyl(0.45, 1.6, M.steel, 0, -2.05, 0, uaRot, undefined, 16);
+const uaSpring = add(new THREE.Mesh(new THREE.TubeGeometry(new Helix(0.55, 7), 200, 0.08, 6, false), M.steel), uaRot);
+uaSpring.position.y = -4.6; uaSpring.scale.y = 1.75;
+cyl(0.22, 3.2, M.steel, 0, -4.45, 0, uaRot, undefined, 12);
+cyl(0.5, 0.45, M.cup, 0, -6.28, 0, uaRot);
+cyl(0.78, 0.4, M.cup, 0, -6.7, 0, uaRot);
+cyl(0.58, 0.3, M.cup, 0, -7.05, 0, uaRot);
+cyl(0.8, 0.4, M.cup, 0, -7.4, 0, uaRot, 1.15);
+const tubeAnchor = new THREE.Object3D(); tubeAnchor.position.set(0.8, -1.0, 0); uaRot.add(tubeAnchor);
+cyl(0.3, 1.0, M.screw, 0.5, -1.0, 0, uaRot, undefined, 10).rotation.z = Math.PI / 2;
+const armTag = new THREE.Object3D(); armTag.position.set(0.4, 14.2, 0); uaYaw.add(armTag);
+const wristTag = new THREE.Object3D(); wristTag.position.set(UA.fh + 1.6, -3.0, 0); uaW.add(wristTag);
+// tip = bottom of the suction cup
 function solveArm(x, y, z) {
   const u = x - SX, v = -(z - SZ);
-  const d = Math.min(Math.hypot(u, v), L1 + L2 - 0.01);
-  const c2 = THREE.MathUtils.clamp((d * d - L1 * L1 - L2 * L2) / (2 * L1 * L2), -1, 1);
-  const q2 = -Math.acos(c2);
-  const q1 = Math.atan2(v, u) - Math.atan2(L2 * Math.sin(q2), L1 + L2 * Math.cos(q2));
-  j1.rotation.y = q1; j2.rotation.y = q2; wr.rotation.y = -q1 - q2;
-  car.position.y = y + 3.3;
+  const yaw = Math.atan2(v, u);
+  const rw = Math.hypot(u, v) - UA.fh - UA.off, yw = y + UA.tool - UA.h;
+  const d = THREE.MathUtils.clamp(Math.hypot(rw, yw), 4, UA.lo + UA.up - 0.05);
+  const a = Math.atan2(yw, rw) + Math.acos(THREE.MathUtils.clamp((UA.lo * UA.lo + d * d - UA.up * UA.up) / (2 * UA.lo * d), -1, 1));
+  const ex = UA.off + UA.lo * Math.cos(a), ey = UA.h + UA.lo * Math.sin(a);
+  const b = Math.atan2(UA.h + yw - ey, UA.off + rw - ex);
+  uaYaw.rotation.y = yaw;
+  uaLo.rotation.z = a;
+  uaCrank.rotation.z = b + Math.PI;
+  uaRear.position.set(UA.off - UA.crank * Math.cos(b), UA.h - UA.crank * Math.sin(b), -1.9); uaRear.rotation.z = a;
+  uaLev1.position.set(UA.off + LV1[0], UA.h + LV1[1], 1.9); uaLev1.rotation.z = a;
+  uaElbow.position.set(ex, ey, 0);
+  uaUp.position.set(ex, ey, 0); uaUp.rotation.z = b;
+  uaLev2.position.set(ex + LV2[0], ey + LV2[1], 1.3); uaLev2.rotation.z = b;
+  uaW.position.set(ex + UA.up * Math.cos(b), ey + UA.up * Math.sin(b), 0);
+  uaRot.rotation.y = -yaw;                        // wrist servo keeps the sheet's direction fixed
 }
-// vacuum pump + valve
-const pump = cyl(1.9, 5.5, M.black, -5, 2.0, -17); pump.rotation.z = Math.PI / 2;
-box(2.2, 2.2, 2.6, M.alu, -1.2, 1.6, -17);
-box(4.6, 0.4, 2.6, M.pcb, -5, 0.3, -13.3);
+// air tube from the pump in the base, along the arm, to the suction rod
 let tubeMesh = null;
-const tmpA = new THREE.Vector3();
+const tA = new THREE.Vector3(), tB = new THREE.Vector3(), tC = new THREE.Vector3(), tD = new THREE.Vector3();
 function updateTube() {
-  tubeAnchor.getWorldPosition(tmpA);
-  const p0 = V(-0.1, 1.8, -17), p2 = tmpA.clone();
-  const mid = p0.clone().lerp(p2, 0.5); mid.y = Math.max(p0.y, p2.y) + 8;
-  const g = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([p0, V(1.5, 5, -16), mid, p2.clone().add(V(0, 4, 0)), p2]), 48, 0.3, 6, false);
+  uaPort.getWorldPosition(tA); uaMk1.getWorldPosition(tB); uaMk2.getWorldPosition(tC); tubeAnchor.getWorldPosition(tD);
+  const lift = tA.clone().lerp(tB, 0.45); lift.y += 3;
+  const g = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([tA, tA.clone().add(V(-1.2, 2.5, 0)), lift, tB, tC, tD.clone().add(V(0, 2.5, 0)), tD]), 64, 0.25, 6, false);
   if (tubeMesh) { tubeMesh.geometry.dispose(); tubeMesh.geometry = g; }
   else { tubeMesh = add(new THREE.Mesh(g, M.tube)); tubeMesh.castShadow = false; }
 }
@@ -4355,7 +4413,7 @@ const scrCanvas = document.createElement('canvas'); scrCanvas.width = 580; scrCa
 const scrTex = new THREE.CanvasTexture(scrCanvas); scrTex.colorSpace = THREE.SRGBColorSpace;
 const scr = new THREE.Mesh(new THREE.PlaneGeometry(29, 18), new THREE.MeshBasicMaterial({ map: scrTex, toneMapped: false }));
 scr.position.set(0, 10.2, 0.41); hinge.add(scr);
-cable([V(64, 0.3, 31), V(69, 0.3, 16), V(72, 0.4, 3)]);
+cable([V(64, 0.3, 31), V(62, 0.3, 21), V(57, 0.6, CZ + 27.6)]);
 
 // ---------- paper ----------
 function drawSeal(ctx, cx, cy, seed) {
@@ -4443,8 +4501,8 @@ function setPage(s, o) {
 }
 
 // ---------- timelines ----------
-const TR = 20;
-const HOME = [-22, TR, -3];
+const TR = 18;
+const HOME = [-21, TR, -3];
 const PR_UP = [-23, TR, -21], PR_DN = [-23, 5.5, -21];
 const BD = [LOAD_BX + PAGE_CX, CZ];
 const BD_UP = [BD[0], TR, BD[1]], BD_DN = [BD[0], PAPER_Y + 0.05, BD[1]];
@@ -4490,7 +4548,7 @@ function track(start, moves) {
 const PARK = CZ - 12;                             // carriage parked toward the back while the arm works
 const START = { bx: LOAD_BX, zc: PARK, hg: TRAVEL, sig: 0 };
 const MACH_PAGE = track(START, [
-  [8.6, 9.8, { bx: bxFor(SEAL_B[0]), zc: zcFor(SEAL_B[1], OFF.cam) }],
+  [8.6, 9.8, { bx: bxCam(SEAL_B[0]), zc: zcFor(SEAL_B[1], OFF.cam) }],
   [10.8, 11.4, { sig: 1 }],
   [10.8, 12.0, { bx: bxFor(INK_B[0]), zc: zcFor(INK_B[1], OFF.sig) }],
   [12.0, 12.5, { hg: SIG_DAB }], [12.8, 13.2, { hg: TRAVEL }],
@@ -4504,7 +4562,7 @@ const MACH_PAGE = track(START, [
   [21.4, 22.6, { bx: LOAD_BX, zc: PARK }],
 ]);
 const MACH_QF = track(START, [
-  [16.2, 17.2, { bx: bxFor(QF_B[0]), zc: zcFor(QF_B[1], OFF.cam) }],
+  [16.2, 17.2, { bx: bxCam(QF_B[0]), zc: zcFor(QF_B[1], OFF.cam) }],
   [18.4, 19.4, { bx: bxFor(INK_B[0]), zc: zcFor(INK_B[1], OFF.seal) }],
   [19.4, 19.9, { hg: SEAL_DAB }], [20.2, 20.6, { hg: TRAVEL }],
   [20.6, 21.6, { bx: bxFor(QF_B[0]), zc: zcFor(QF_B[1], OFF.seal) }],
@@ -4541,18 +4599,17 @@ const MODES = {
 
 // ---------- labels ----------
 const sealTag = new THREE.Object3D(); sealTag.position.set(-2.4, 0.5, -2.4); sealA.add(sealTag);
-const sigTag = new THREE.Object3D(); sigTag.position.set(0.6, 5.3, -1.9); sigHead.add(sigTag);
-const armTag = new THREE.Object3D(); armTag.position.set(-3.2, 45.4, 0); j1.add(armTag);
+const sigTag = new THREE.Object3D(); sigTag.position.set(0.6, 10.3, -1.9); sigHead.add(sigTag);
 const wp = (o) => () => o.getWorldPosition(new THREE.Vector3());
 const PARTS = [
   ['喷墨打印机', '你们现有的那台，一次出一页', () => V(-44, 17.6, -38)],
-  ['SCARA 机械臂', '金属臂，臂长 30 cm，¥500。只搬纸，不用力', wp(armTag)],
-  ['吸盘 + 气泵', '两个吸盘吸住纸中间，电磁阀一放气就松开', wp(wristTag)],
-  ['盖章机', '二手 3D 打印机（CR-10S），拆掉喷头，从不加热。丝杆往下压出力', () => V(GX, 66, CZ - 24)],
-  ['公章章座', '弹簧压多少就是多大力，章面自己贴平', wp(sealTag)],
-  ['签名章章座', '舵机放下来才盖，平时抬起，不碍事', wp(sigTag)],
-  ['小摄像头', '盖之前拍一下，纸放偏了就停', wp(camHead)],
-  ['印泥盒', '魔术贴粘在台面上，两个章轮流蘸', wp(inkTag)],
+  ['uArm Swift Pro 机械臂', '二手 ¥300，能伸到 32 cm。底座里有气泵，只搬纸，不用力', wp(armTag)],
+  ['转腕舵机 + 吸盘', 'MG90S 装在原来万能夹的位置，跟着手臂反着转，纸的方向就不变；风琴吸盘吸住纸中间', wp(wristTag)],
+  ['盖章机', '二手 Artillery 响尾蛇 X2，¥300。喷头留着、从不加热；台面前后走，横梁左右走、上下压', () => V(ZSX, 67, CZ - UPZ)],
+  ['公章章座', '夹在喷头旁边。弹簧压多少就是多大力（先用厨房秤试，估计 5 公斤左右），章面自己贴平', wp(sealTag)],
+  ['签名章章座', '在喷头另一边。舵机放下来才盖，平时抬起，不碍事', wp(sigTag)],
+  ['小摄像头', '装在喷头前面，盖之前拍一下，纸放偏了就停', wp(camHead)],
+  ['印泥盒', '放在打印的印泥盒托里，粘在台面上，两个章轮流蘸', wp(inkTag)],
   ['盖章垫 + 定位角', '纸靠着定位角放，下面垫橡胶垫，章才印得清楚', wp(stopTag)],
   ['正本盘', '盖好的正本按页码叠好', () => V(TRAYS.正本.x - 6, 6, TRAYS.正本.z + 13)],
   ['副本盘', '副本单独叠一摞', () => V(TRAYS.副本.x + 4, 6, TRAYS.副本.z + 13)],
@@ -4677,9 +4734,9 @@ function drawQfFig() {
 
 // ---------- camera orbit ----------
 const VIEWS = {
-  all: { target: V(10, 12, -10), r: 235, theta: 0.5, phi: 0.98 },
-  press: { target: V(32, 13, -9), r: 86, theta: -0.62, phi: 1.08 },
-  bed: { target: V(LOAD_BX + PAGE_CX + 4, 7, CZ + 1), r: 72, theta: -0.25, phi: 0.42 },
+  all: { target: V(12, 14, -10), r: 240, theta: 0.5, phi: 0.98 },
+  press: { target: V(HX - 5, PAPER_Y + 5, CZ + 3), r: 82, theta: -0.62, phi: 1.08 },
+  bed: { target: V(LOAD_BX + PAGE_CX + 4, BED_TOP, CZ + 1), r: 72, theta: -0.25, phi: 0.42 },
   top: { target: V(12, 0, -14), r: 250, theta: 0.0, phi: 0.12 },
 };
 const orbit = { target: VIEWS.all.target.clone(), r: VIEWS.all.r, theta: VIEWS.all.theta, phi: VIEWS.all.phi };
@@ -4836,13 +4893,13 @@ function applyMachine(m, inkA, inkB) {
   const faceA = Math.max(relA, surfaceAt(px, m.zc + OFF.seal - CZ));
   sealA.position.y = -SEAL_DROP + (faceA - relA);
   springA.position.y = sealA.position.y + 6.6;
-  springA.scale.y = Math.max(0.3, -3.4 - springA.position.y);
+  springA.scale.y = Math.max(0.3, 1.6 - springA.position.y);
   // 签名章
   const relB = m.hg - SIG_DROP + (1 - m.sig) * SIG_LIFT;
   const faceB = Math.max(relB, surfaceAt(px, m.zc + OFF.sig - CZ));
   sealB.position.y = -SIG_DROP + (faceB - relB);
   springB.position.y = sealB.position.y + 6.6;
-  springB.scale.y = Math.max(0.3, -4.4 - springB.position.y);
+  springB.scale.y = Math.max(0.3, 0.6 - springB.position.y);
   M.sealA.color.setHex(inkA ? 0xd8251f : 0xa82822);
   M.sealB.color.setHex(inkB ? 0xd8251f : 0xa82822);
 }
